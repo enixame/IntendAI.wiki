@@ -1,0 +1,1 @@
+La classe IntentPredictionPipeline implémente un pipeline de bout en bout pour la prédiction d'intentions basé sur le modèle DeBERTa de Hugging Face. Voici une explication détaillée de chaque composant et de la manière dont ils interagissent pour réaliser la tâche de classification de séquences.
