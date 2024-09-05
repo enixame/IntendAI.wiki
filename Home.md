@@ -9,17 +9,4 @@ La classe IntentPredictionPipeline implémente un pipeline de bout en bout pour 
 `Phrase: 'Tu dois aller par là.' - Prédiction: 'backseat'`
 `Phrase: 'Vas à gauche.' - Prédiction: 'bad'`
 `Phrase: 'C'est vraiment nul ce que tu fais.' - Prédiction: 'bad'`
-`Phrase: 't'es nul.' - Prédiction: 'bad'`
-
-`.....Matrice de confusion :<br/>
-[[  0   0] <br/>
- [  5 114]]`
-
-`Rapport de classification : <br/>
-               precision    recall  f1-score   support<br/>
-
-     backseat       1.00      0.96      0.98       119<br/>
-<br/>
-    micro avg       1.00      0.96      0.98       119<br/>
-    macro avg       1.00      0.96      0.98       119<br/>
- weighted avg       1.00      0.96      0.98       119`
+`Phrase: 't'es nul.' - Prédiction: 'bad'
