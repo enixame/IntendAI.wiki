@@ -9,4 +9,4 @@ La classe IntentPredictionPipeline implémente un pipeline de bout en bout pour 
 `Phrase: 'Tu dois aller par là.' - Prédiction: 'backseat'`
 `Phrase: 'Vas à gauche.' - Prédiction: 'bad'`
 `Phrase: 'C'est vraiment nul ce que tu fais.' - Prédiction: 'bad'`
-`Phrase: 't'es nul.' - Prédiction: 'bad'
+`Phrase: 't'es nul.' - Prédiction: 'bad'`
