@@ -109,5 +109,7 @@ Les paramètres de la classe TrainingArguments définissent les configurations p
 **Importance**: Gère l'espace disque utilisé pour sauvegarder les modèles en supprimant les checkpoints les plus anciens, permettant de conserver les modèles les plus récents et les plus pertinents.
 
 
+***
+
 
 Ces paramètres permettent un contrôle précis de l'entraînement du modèle, en ajustant des aspects critiques comme la durée, la précision, la stabilité et la gestion des ressources.
